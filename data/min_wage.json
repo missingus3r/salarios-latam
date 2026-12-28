@@ -146,7 +146,15 @@
       "frequency": "monthly",
       "notes": "Salário mínimo federal nominal, R$ 1.621 vigente todo 2026 (serie oficial MTE/IPEA MTE12_SALMIN12, verificada 09-sep-2026). Estados pueden fijar pisos regionais superiores (SP, RJ, etc).",
       "source_url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='MTE12_SALMIN12')",
-      "source_name": "Ipeadata — serie MTE12_SALMIN12 (Ministério do Trabalho e Emprego)"
+      "source_name": "Ipeadata — serie MTE12_SALMIN12 (Ministério do Trabalho e Emprego)",
+      "schedule": {
+        "2027-01-01": {
+          "amount_local": 1743,
+          "next": "2028-01-01",
+          "source_url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D13219.htm",
+          "source_name": "Planalto — Decreto nº 13.219, de 23/12/2026"
+        }
+      }
     },
     {
       "pais": "Chile",
@@ -172,7 +180,15 @@
       "frequency": "monthly",
       "notes": "SMMLV. Decretos 1469 y 1470 de 2025. Aumento nominal 23% vs 2025. Auxilio transporte $249.095 adicional.",
       "source_url": "https://www.presidencia.gov.co/prensa/Paginas/Salario-vital-2-000-000-a-partir-de-enero-de-2026-251230.aspx",
-      "source_name": "Presidencia de Colombia"
+      "source_name": "Presidencia de Colombia",
+      "schedule": {
+        "2027-01-01": {
+          "amount_local": 1927746,
+          "next": "2028-01-01",
+          "source_url": "https://actualicese.com/con-decretos-gobierno-nacional-oficializo-aumento-del-salario-minimo-y-auxilio-de-transporte-para-2027/",
+          "source_name": "Decreto 1985 de 2026 (vía Actualícese)"
+        }
+      }
     },
     {
       "pais": "Costa Rica",
@@ -198,7 +214,15 @@
       "frequency": "monthly",
       "notes": "Salario mínimo general nacional. $315,04 MXN/día × 30,4167 (365/12). Zona Libre de la Frontera Norte (ZLFN): $440,87/día. Ambos vigentes desde el 1-ene-2026 (+6,5% general, +5% ZLFN, incluye MIR de $17,01), resolución CONASAMI publicada en el DOF.",
       "source_url": "https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026",
-      "source_name": "CONASAMI México — Incremento a los salarios mínimos para 2026"
+      "source_name": "CONASAMI México — Incremento a los salarios mínimos para 2026",
+      "schedule": {
+        "2027-01-01": {
+          "amount_local": 10589,
+          "next": "2028-01-01",
+          "source_url": "https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2027",
+          "source_name": "CONASAMI — $348,12/día × 365/12"
+        }
+      }
     },
     {
       "pais": "Panamá",
@@ -224,7 +248,21 @@
       "frequency": "monthly",
       "notes": "Salario Mínimo Nacional (SMN). Decreto del 26-dic-2025 fijó dos tramos en 2026: ene $24.572 (+4,1%) y jul $25.383 (+3,3% adicional, vigente desde 1-jul-2026, ~USD 630). Jornal $1.015,32 · hora $126,92.",
       "source_url": "https://www.gub.uy/ministerio-trabajo-seguridad-social/comunicacion/noticias/salario-minimo-nacional-24572-desde-1o-enero-2026",
-      "source_name": "MTSS Uruguay"
+      "source_name": "MTSS Uruguay",
+      "schedule": {
+        "2027-01-01": {
+          "amount_local": 26300,
+          "next": "2027-07-01",
+          "source_url": "https://www.gub.uy/presidencia/comunicacion/noticias/gobierno-definio-aumento-7-para-salario-minimo-nacional-2027",
+          "source_name": "Presidencia de Uruguay — 16/12/2026"
+        },
+        "2027-07-01": {
+          "amount_local": 27150,
+          "next": "2028-01-01",
+          "source_url": "https://www.gub.uy/presidencia/comunicacion/noticias/gobierno-definio-aumento-7-para-salario-minimo-nacional-2027",
+          "source_name": "Presidencia de Uruguay — 16/12/2026"
+        }
+      }
     }
   ]
 }
