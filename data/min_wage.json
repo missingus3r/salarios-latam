@@ -1,6 +1,6 @@
 {
   "version": "1.1.9",
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-29",
   "methodology": "Salarios mínimos legales mensuales vigentes a octubre 2026 por país. USD aproximado calculado con el tipo de cambio oficial de VENTA (o valor de referencia único) publicado por el banco central / autoridad estadística de cada país con últimas cotizaciones verificadas entre el 25 y el 30 de septiembre de 2026: BCRA $1.522,00 (AR), BCB Bs 12,02 (BO), PTAX R$5,2204 (BR), dólar observado SII/BCCh $965,71 (CL), TRM $3.341,23 (CO), BCCR ₡458,43 (CR), FIX Banxico $17,8413 (MX), paridad 1:1 (PA), BCU $40,237 (UY). Países con esquema heterogéneo (PA, CR) reportan la categoría más representativa con nota explicativa. Último ajuste oct 2026: AR $391.200 (segundo escalón de la Res. 4/2026, laudo del Ejecutivo; senda mensual hasta abr-2027 $437.000). Ajustes jul 2026: UY $25.383, CL $553.553 (Ley 21.830). Ojo BO: el peg de Bs 6,96/USD se rompió el 1-jul-2026 y el boliviano se depreció ~83% hasta septiembre, así que el mínimo en USD cae de ~474 a ~275 sin que el monto en bolivianos haya cambiado.",
   "fx_rates_used": {
     "ARS_USD": 1522.0,
@@ -84,7 +84,7 @@
       "iso": "AR",
       "currency": "ARS",
       "amount_local": 406400,
-      "amount_usd_approx": 257,
+      "amount_usd_approx": 267,
       "effective_date": "2026-12-01",
       "next_adjustment": "2027-01-01",
       "frequency": "monthly",
@@ -194,14 +194,22 @@
       "pais": "Costa Rica",
       "iso": "CR",
       "currency": "CRC",
-      "amount_local": 370000,
-      "amount_usd_approx": 807,
+      "amount_local": 373092.3,
+      "amount_usd_approx": 814,
       "effective_date": "2026-01-01",
       "next_adjustment": "2027-01-01",
       "frequency": "monthly",
-      "notes": "Aproximación categoría 'Trabajador no calificado genérico'. CR tiene tabla con +60 ocupaciones, monto exacto varía. Ajuste +1,63% Decreto 45303-MTSS. Fijación anual: la lista 2026 rige desde el 01-ene-2026 todo el año (sin decreto de II semestre; verificado 04-sep-2026).",
+      "notes": "Categoría 'Trabajador en ocupación no calificada genérico' (TONCG), monto exacto de la lista oficial 2026. CR tiene tabla con +60 ocupaciones. Desde 2027 la lista fija todo por jornada diaria: el mensual es el diario × 30 (art. 7 del decreto).",
       "source_url": "https://www.mtss.go.cr/temas-laborales/salarios/lista_salarios_minimos_2026.pdf",
-      "source_name": "MTSS Costa Rica — Lista 2026"
+      "source_name": "MTSS Costa Rica — Lista 2026",
+      "schedule": {
+        "2027-01-01": {
+          "amount_local": 379440,
+          "next": "2028-01-01",
+          "source_url": "https://www.mtss.go.cr/temas-laborales/salarios/lista_salarios_minimos_2027.pdf",
+          "source_name": "MTSS Costa Rica — Lista 2027 (₡12.648/día × 30)"
+        }
+      }
     },
     {
       "pais": "México",

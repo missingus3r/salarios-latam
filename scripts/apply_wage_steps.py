@@ -83,6 +83,10 @@ def main() -> int:
                 })
                 continue
             w["amount_local"] = amount
+            # El sitio muestra amount_usd_approx: sin esto quedaba el del escalón anterior.
+            rate = (data.get("fx_rates_used") or {}).get(f"{w.get('currency')}_USD")
+            if rate:
+                w["amount_usd_approx"] = round(amount / rate)
             w["effective_date"] = date
             w["next_adjustment"] = step.get("next")
             for k in ("source_url", "source_name"):
