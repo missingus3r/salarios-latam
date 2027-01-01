@@ -13,11 +13,11 @@
       "scope": "Salario mínimo legal Argentina 2026 (senda escalonada nov 2025 → ago 2026)"
     },
     {
-      "name": "Presidencia de Colombia — SMMLV 2026",
-      "url": "https://www.presidencia.gov.co/prensa/Paginas/Salario-vital-2-000-000-a-partir-de-enero-de-2026-251230.aspx",
-      "license": "Oficial",
-      "fetched": "2026-05-22",
-      "scope": "SMMLV Colombia 2026 (Decretos 1469/1470)"
+      "name": "Actualícese — Decretos 1985 y 1986 de 2026 (Colombia)",
+      "url": "https://actualicese.com/con-decretos-gobierno-nacional-oficializo-aumento-del-salario-minimo-y-auxilio-de-transporte-para-2027/",
+      "license": "Público, no oficial",
+      "fetched": "2027-01-01",
+      "scope": "SMMLV Colombia 2027: $1.927.746 (Decreto 1985) y auxilio de transporte (Decreto 1986)"
     },
     {
       "name": "Dirección del Trabajo de Chile",
@@ -34,11 +34,11 @@
       "scope": "Salario mínimo Panamá 2026-2027 por sector y región"
     },
     {
-      "name": "MTSS Costa Rica — Lista salarios mínimos 2026",
-      "url": "https://www.mtss.go.cr/temas-laborales/salarios/lista_salarios_minimos_2026.pdf",
+      "name": "MTSS Costa Rica — Lista salarios mínimos 2027",
+      "url": "https://www.mtss.go.cr/temas-laborales/salarios/lista_salarios_minimos_2027.pdf",
       "license": "Oficial",
-      "fetched": "2026-09-04",
-      "scope": "Salarios mínimos Costa Rica 2026 (Decreto 45303-MTSS)"
+      "fetched": "2027-01-01",
+      "scope": "Salarios mínimos Costa Rica 2027 (TONC ₡12.648 por día)"
     },
     {
       "name": "Sysarmy / OpenQube — Encuesta sueldos 2026.01",
@@ -137,17 +137,17 @@
       "scope": "Salario mínimo Argentina — laudo del Ejecutivo, senda sep-2026 a abr-2027"
     },
     {
-      "name": "CONASAMI México — Incremento a los salarios mínimos para 2026",
-      "url": "https://www.gob.mx/conasami/articulos/incremento-a-los-salarios-minimos-para-2026",
+      "name": "DOF México — Salarios mínimos 2027 (CONASAMI, 21-dic-2026)",
+      "url": "https://sidof.segob.gob.mx/notas/docFuente/5808309",
       "license": "Oficial",
-      "fetched": "2026-09-09",
-      "scope": "Salario mínimo general $315,04/día y ZLFN $440,87/día, vigentes 1-ene-2026"
+      "fetched": "2027-01-01",
+      "scope": "Salario mínimo general $348,12/día y ZLFN $462,91/día, vigentes 1-ene-2027"
     },
     {
-      "name": "Ipeadata (MTE) — serie MTE12_SALMIN12",
-      "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='MTE12_SALMIN12')",
+      "name": "Planalto — Decreto nº 13.219, de 23/12/2026",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D13219.htm",
       "license": "Oficial",
-      "fetched": "2026-09-09",
+      "fetched": "2027-01-01",
       "scope": "Salário mínimo federal Brasil — R$ 1.743 desde 1-ene-2027"
     },
     {
